@@ -1,0 +1,16 @@
+{
+  "written": "2027-01-01T01:12:20+05:00",
+  "known_when_written": "The first of at most twelve passes had ended. On the tuning photos its average precision at half overlap was 0.279 for Brazil (881 photos) and 0.036 for Iraq (600 photos), through the product's own code. The run had not ended, and no test photo from any of the three countries had been scored. No Italian picture had been opened.",
+  "which_pass": {
+    "rule": "The weights of every pass are kept. When the run ends, each pass is run through the product's own code on all 881 Brazilian and all 600 Iraqi tuning photos. The pass with the highest mean of the two average precisions at half overlap is used. A tie goes to the earlier pass.",
+    "why": "To save time, the training script scores a pass on only a quarter of the empty Brazilian tuning photos, which hides false alarms. That shorter score still decides when the run stops early."
+  },
+  "least_score": "One least score for all countries, chosen on the tuning photos: the lowest score with at most 10 false alarms per 100 photos in Brazil and in Iraq, each counted on all its tuning photos.",
+  "what_the_finder_may_do": {
+    "marks": { "found_share_at_least": 0.5, "false_alarms_per_100_photos_at_most": 10, "must_hold_in": ["it", "br-test", "iq-test"], "means": "Photos without a find are deleted after reading, and people check only the finds." },
+    "suggests": { "found_share_at_least": 0.25, "false_alarms_per_100_photos_at_most": 25, "must_hold_in": ["it"], "means": "Every photo is kept until a person has looked at it. The finder's marks are drawn on the photos as a hint, and it never says a road is clear." },
+    "off": { "means": "Anything lower. No marks are drawn. A person goes through the photos and marks the holes." }
+  },
+  "counting": "A hole counts as found when a box shares at least a tenth of their joint area with it. A box that does so with no hole is a false alarm. Each test set is scored once.",
+  "in_every_case": "A person decides on every hole before it goes on the list. The list, map, patch runs, crew page and year report work without the finder."
+}

@@ -1,0 +1,7 @@
+/** History lines in the words people use. */
+const SAY: Record<string, string> = {
+  "hole.added": "added", "hole.kept": "kept and put on the list", "hole.thrown_out": "thrown out as not a hole", "hole.back_to_check": "sent back to be checked", "hole.another": "said to be a different hole", "hole.width": "width changed to", "hole.depth": "depth changed to", "hole.note": "note changed to", "hole.call": "a call added", "hole.moved": "moved on the map", "hole.road": "road changed to", "hole.pinned": "moved on the list", "hole.unpinned": "put back by points", "hole.patched": "marked patched", "hole.unpatched": "patch taken back", "hole.joined": "two entries joined", "hole.deleted": "deleted",
+  "drive.added": "drive added", "drive.looked": "gone through,", "drive.deleted": "drive deleted", "photo.deleted": "photo deleted", "run.made": "run made", "run.changed": "run changed", "run.deleted": "run deleted", "roads.added": "roads added from this file", "roads.deleted": "all roads deleted", "road.changed": "road changed", "road.deleted": "road deleted", "workspace.zone": "time zone changed to", "town.changed": "town settings changed", "link.made": "link made", "link.renewed": "link replaced", "link.stopped": "link switched off",
+};
+export const sayAction = (a: string) => SAY[a] ?? a.replace(/[._]/g, " ");
+export const clear = (v: unknown): string => (v === null || v === undefined || v === "" ? "" : typeof v === "string" ? v : typeof v === "object" ? "" : String(v));

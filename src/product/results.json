@@ -1,0 +1,257 @@
+{
+ "frozen": {
+  "written": "2027-01-01T08:12",
+  "least": 0.31,
+  "false_alarms_per_100_tuning_photos": 8.8,
+  "least_simple": 0.3,
+  "pass": "4",
+  "one_photo_at_least": 0.47,
+  "two_photos_at_least": 0.31,
+  "chosen_on": "the tuning photos from Brazil and Iraq only"
+ },
+ "sets": [
+  {
+   "set": "it",
+   "ours": {
+    "ap50": 0.121,
+    "photos": 2009,
+    "holes": 1261,
+    "photos_with_holes": 795,
+    "found": 247,
+    "found_share": 0.196,
+    "photos_right": 225,
+    "boxes": 503,
+    "false_alarms": 257,
+    "false_alarms_per_100_photos": 12.8
+   },
+   "simple": {
+    "ap50": 0.002,
+    "photos": 2009,
+    "holes": 1261,
+    "photos_with_holes": 795,
+    "found": 7,
+    "found_share": 0.006,
+    "photos_right": 6,
+    "boxes": 46,
+    "false_alarms": 39,
+    "false_alarms_per_100_photos": 1.9
+   }
+  },
+  {
+   "set": "br-test",
+   "ours": {
+    "ap50": 0.603,
+    "photos": 1849,
+    "holes": 182,
+    "photos_with_holes": 130,
+    "found": 155,
+    "found_share": 0.852,
+    "photos_right": 114,
+    "boxes": 436,
+    "false_alarms": 278,
+    "false_alarms_per_100_photos": 15.0
+   },
+   "simple": {
+    "ap50": 0.045,
+    "photos": 1849,
+    "holes": 182,
+    "photos_with_holes": 130,
+    "found": 19,
+    "found_share": 0.104,
+    "photos_right": 18,
+    "boxes": 104,
+    "false_alarms": 85,
+    "false_alarms_per_100_photos": 4.6
+   }
+  },
+  {
+   "set": "iq-test",
+   "ours": {
+    "ap50": 0.188,
+    "photos": 1200,
+    "holes": 450,
+    "photos_with_holes": 270,
+    "found": 129,
+    "found_share": 0.287,
+    "photos_right": 120,
+    "boxes": 341,
+    "false_alarms": 212,
+    "false_alarms_per_100_photos": 17.7
+   },
+   "simple": {
+    "ap50": 0.025,
+    "photos": 1200,
+    "holes": 450,
+    "photos_with_holes": 270,
+    "found": 26,
+    "found_share": 0.058,
+    "photos_right": 25,
+    "boxes": 123,
+    "false_alarms": 96,
+    "false_alarms_per_100_photos": 8.0
+   }
+  }
+ ],
+ "order": {
+  "about": "Made-up towns. harmWithOursPercent is the middle town's harm with our order as a share of the harm with the other order: under 100 means ours is better.",
+  "towns": 200,
+  "weeks": 26,
+  "patchedAWeek": 10,
+  "usual": {
+   "note": "Main roads carry ten times a local road",
+   "against": {
+    "largest box in the photo first": {
+     "harmWithOursPercent": 77.8,
+     "townsWhereOursIsBetter": 200
+    },
+    "widest hole first": {
+     "harmWithOursPercent": 80.7,
+     "townsWhereOursIsBetter": 200
+    },
+    "oldest report first": {
+     "harmWithOursPercent": 46,
+     "townsWhereOursIsBetter": 200
+    },
+    "most calls first": {
+     "harmWithOursPercent": 77.2,
+     "townsWhereOursIsBetter": 200
+    },
+    "main roads first, then oldest": {
+     "harmWithOursPercent": 89.3,
+     "townsWhereOursIsBetter": 199
+    },
+    "all-knowing": {
+     "harmWithOursPercent": 114.6,
+     "townsWhereOursIsBetter": 0
+    }
+   }
+  },
+  "flat": {
+   "note": "Roads differ much less, so the road says less",
+   "against": {
+    "largest box in the photo first": {
+     "harmWithOursPercent": 96,
+     "townsWhereOursIsBetter": 161
+    },
+    "widest hole first": {
+     "harmWithOursPercent": 98.4,
+     "townsWhereOursIsBetter": 123
+    },
+    "oldest report first": {
+     "harmWithOursPercent": 62.2,
+     "townsWhereOursIsBetter": 200
+    },
+    "most calls first": {
+     "harmWithOursPercent": 80,
+     "townsWhereOursIsBetter": 200
+    },
+    "main roads first, then oldest": {
+     "harmWithOursPercent": 82.1,
+     "townsWhereOursIsBetter": 200
+    },
+    "all-knowing": {
+     "harmWithOursPercent": 121,
+     "townsWhereOursIsBetter": 0
+    }
+   }
+  },
+  "wrong": {
+   "note": "The kind of road says nothing about traffic. Bad for our order on purpose",
+   "against": {
+    "largest box in the photo first": {
+     "harmWithOursPercent": 107.3,
+     "townsWhereOursIsBetter": 20
+    },
+    "widest hole first": {
+     "harmWithOursPercent": 110,
+     "townsWhereOursIsBetter": 10
+    },
+    "oldest report first": {
+     "harmWithOursPercent": 68,
+     "townsWhereOursIsBetter": 200
+    },
+    "most calls first": {
+     "harmWithOursPercent": 91.3,
+     "townsWhereOursIsBetter": 187
+    },
+    "main roads first, then oldest": {
+     "harmWithOursPercent": 69.5,
+     "townsWhereOursIsBetter": 200
+    },
+    "all-knowing": {
+     "harmWithOursPercent": 138.3,
+     "townsWhereOursIsBetter": 0
+    }
+   }
+  }
+ },
+ "joining": {
+  "about": "Made-up drives: 3 km, 60 holes, a third of them 1.2 to 4 m from another. A photo every 7.6 m. Numbers are for 100 holes seen, over 200 drives. No open photo set has both labelled holes and positions, so this is not a test on real roads.",
+  "drives": 200,
+  "gps2m": {
+   "oneDrive": {
+    "ours": {
+     "listedTwicePer100": 4,
+     "swallowedPer100": 9.1
+    },
+    "within 1 m": {
+     "listedTwicePer100": 43.9,
+     "swallowedPer100": 2.8
+    },
+    "within 2 m": {
+     "listedTwicePer100": 17.3,
+     "swallowedPer100": 10.9
+    },
+    "within 3 m": {
+     "listedTwicePer100": 6,
+     "swallowedPer100": 20.3
+    }
+   },
+   "secondDrive": {
+    "rightPer100": 34.6,
+    "askedPer100": 58.3,
+    "wrongHolePer100": 2.1,
+    "listedAgainPer100": 5
+   }
+  },
+  "gps5m": {
+   "oneDrive": {
+    "ours": {
+     "listedTwicePer100": 12.3,
+     "swallowedPer100": 8.5
+    },
+    "within 1 m": {
+     "listedTwicePer100": 54.2,
+     "swallowedPer100": 2.1
+    },
+    "within 2 m": {
+     "listedTwicePer100": 28.5,
+     "swallowedPer100": 9.4
+    },
+    "within 3 m": {
+     "listedTwicePer100": 13.1,
+     "swallowedPer100": 17.3
+    }
+   },
+   "secondDrive": {
+    "rightPer100": 19.7,
+    "askedPer100": 65.2,
+    "wrongHolePer100": 1.1,
+    "listedAgainPer100": 14.1
+   }
+  }
+ },
+ "blur": {
+  "date": "2027-01-01",
+  "photos": 60,
+  "which": "Photos with a pothole from the Iraqi training recordings, spread evenly over all of them (training/blur-sheets.ts). The finder of people and vehicles is a general one we did not train, so these photos were new to it.",
+  "how": "The road part of each photo with the outlines drawn on it, looked at by the maker of Patchturn. Counts are by eye, of people and vehicles large enough to make out.",
+  "people": 70,
+  "peopleMissed": 1,
+  "vehicles": 240,
+  "vehiclesMissed": 9,
+  "missedWhy": "The person and five vehicles were partly hidden by a stall, bins or trees. Four vehicles were in strong glare. No face or plate could be read in what was missed.",
+  "leftAlone": "Pictures of people on posters are not blurred.",
+  "changed": "In 6 of the 60 photos a kerb was taken for a train and the blur covered bare road. We took trains off the list. No real vehicle depended on it."
+ }
+}

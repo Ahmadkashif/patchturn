@@ -1,0 +1,41 @@
+{
+ "what": "Average precision at half overlap, on all 881 Brazilian and 600 Iraqi tuning photos",
+ "passes": {
+  "0": {
+   "brazil": 0.2795,
+   "iraq": 0.0356,
+   "mean": 0.1575
+  },
+  "1": {
+   "brazil": 0.3027,
+   "iraq": 0.1093,
+   "mean": 0.206
+  },
+  "2": {
+   "brazil": 0.3753,
+   "iraq": 0.199,
+   "mean": 0.2872
+  },
+  "3": {
+   "brazil": 0.3667,
+   "iraq": 0.2021,
+   "mean": 0.2844
+  },
+  "4": {
+   "brazil": 0.3765,
+   "iraq": 0.2295,
+   "mean": 0.303
+  },
+  "5": {
+   "brazil": 0.3521,
+   "iraq": 0.1997,
+   "mean": 0.2759
+  },
+  "6": {
+   "brazil": 0.348,
+   "iraq": 0.2019,
+   "mean": 0.2749
+  }
+ },
+ "use": "4"
+}

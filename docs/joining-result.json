@@ -1,0 +1,56 @@
+{
+ "about": "Made-up drives: 3 km, 60 holes, a third of them 1.2 to 4 m from another. A photo every 7.6 m. Numbers are for 100 holes seen, over 200 drives. No open photo set has both labelled holes and positions, so this is not a test on real roads.",
+ "drives": 200,
+ "gps2m": {
+  "oneDrive": {
+   "ours": {
+    "listedTwicePer100": 4,
+    "swallowedPer100": 9.1
+   },
+   "within 1 m": {
+    "listedTwicePer100": 43.9,
+    "swallowedPer100": 2.8
+   },
+   "within 2 m": {
+    "listedTwicePer100": 17.3,
+    "swallowedPer100": 10.9
+   },
+   "within 3 m": {
+    "listedTwicePer100": 6,
+    "swallowedPer100": 20.3
+   }
+  },
+  "secondDrive": {
+   "rightPer100": 34.6,
+   "askedPer100": 58.3,
+   "wrongHolePer100": 2.1,
+   "listedAgainPer100": 5
+  }
+ },
+ "gps5m": {
+  "oneDrive": {
+   "ours": {
+    "listedTwicePer100": 12.3,
+    "swallowedPer100": 8.5
+   },
+   "within 1 m": {
+    "listedTwicePer100": 54.2,
+    "swallowedPer100": 2.1
+   },
+   "within 2 m": {
+    "listedTwicePer100": 28.5,
+    "swallowedPer100": 9.4
+   },
+   "within 3 m": {
+    "listedTwicePer100": 13.1,
+    "swallowedPer100": 17.3
+   }
+  },
+  "secondDrive": {
+   "rightPer100": 19.7,
+   "askedPer100": 65.2,
+   "wrongHolePer100": 1.1,
+   "listedAgainPer100": 14.1
+  }
+ }
+}

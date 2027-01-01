@@ -1,0 +1,13 @@
+{
+ "date": "2027-01-01",
+ "photos": 60,
+ "which": "Photos with a pothole from the Iraqi training recordings, spread evenly over all of them (training/blur-sheets.ts). The finder of people and vehicles is a general one we did not train, so these photos were new to it.",
+ "how": "The road part of each photo with the outlines drawn on it, looked at by the maker of Patchturn. Counts are by eye, of people and vehicles large enough to make out.",
+ "people": 70,
+ "peopleMissed": 1,
+ "vehicles": 240,
+ "vehiclesMissed": 9,
+ "missedWhy": "The person and five vehicles were partly hidden by a stall, bins or trees. Four vehicles were in strong glare. No face or plate could be read in what was missed.",
+ "leftAlone": "Pictures of people on posters are not blurred.",
+ "changed": "In 6 of the 60 photos a kerb was taken for a train and the blur covered bare road. We took trains off the list. No real vehicle depended on it."
+}

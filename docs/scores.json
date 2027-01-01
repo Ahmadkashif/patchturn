@@ -1,0 +1,95 @@
+{
+ "frozen": {
+  "written": "2027-01-01T08:12",
+  "least": 0.31,
+  "false_alarms_per_100_tuning_photos": 8.8,
+  "least_simple": 0.3,
+  "pass": "4",
+  "one_photo_at_least": 0.47,
+  "two_photos_at_least": 0.31,
+  "chosen_on": "the tuning photos from Brazil and Iraq only"
+ },
+ "sets": [
+  {
+   "set": "it",
+   "ours": {
+    "ap50": 0.121,
+    "photos": 2009,
+    "holes": 1261,
+    "photos_with_holes": 795,
+    "found": 247,
+    "found_share": 0.196,
+    "photos_right": 225,
+    "boxes": 503,
+    "false_alarms": 257,
+    "false_alarms_per_100_photos": 12.8
+   },
+   "simple": {
+    "ap50": 0.002,
+    "photos": 2009,
+    "holes": 1261,
+    "photos_with_holes": 795,
+    "found": 7,
+    "found_share": 0.006,
+    "photos_right": 6,
+    "boxes": 46,
+    "false_alarms": 39,
+    "false_alarms_per_100_photos": 1.9
+   }
+  },
+  {
+   "set": "br-test",
+   "ours": {
+    "ap50": 0.603,
+    "photos": 1849,
+    "holes": 182,
+    "photos_with_holes": 130,
+    "found": 155,
+    "found_share": 0.852,
+    "photos_right": 114,
+    "boxes": 436,
+    "false_alarms": 278,
+    "false_alarms_per_100_photos": 15.0
+   },
+   "simple": {
+    "ap50": 0.045,
+    "photos": 1849,
+    "holes": 182,
+    "photos_with_holes": 130,
+    "found": 19,
+    "found_share": 0.104,
+    "photos_right": 18,
+    "boxes": 104,
+    "false_alarms": 85,
+    "false_alarms_per_100_photos": 4.6
+   }
+  },
+  {
+   "set": "iq-test",
+   "ours": {
+    "ap50": 0.188,
+    "photos": 1200,
+    "holes": 450,
+    "photos_with_holes": 270,
+    "found": 129,
+    "found_share": 0.287,
+    "photos_right": 120,
+    "boxes": 341,
+    "false_alarms": 212,
+    "false_alarms_per_100_photos": 17.7
+   },
+   "simple": {
+    "ap50": 0.025,
+    "photos": 1200,
+    "holes": 450,
+    "photos_with_holes": 270,
+    "found": 26,
+    "found_share": 0.058,
+    "photos_right": 25,
+    "boxes": 123,
+    "false_alarms": 96,
+    "false_alarms_per_100_photos": 8.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "about": "Made-up towns. harmWithOursPercent is the middle town's harm with our order as a share of the harm with the other order: under 100 means ours is better.",
+ "towns": 200,
+ "weeks": 26,
+ "patchedAWeek": 10,
+ "usual": {
+  "note": "Main roads carry ten times a local road",
+  "against": {
+   "largest box in the photo first": {
+    "harmWithOursPercent": 77.8,
+    "townsWhereOursIsBetter": 200
+   },
+   "widest hole first": {
+    "harmWithOursPercent": 80.7,
+    "townsWhereOursIsBetter": 200
+   },
+   "oldest report first": {
+    "harmWithOursPercent": 46,
+    "townsWhereOursIsBetter": 200
+   },
+   "most calls first": {
+    "harmWithOursPercent": 77.2,
+    "townsWhereOursIsBetter": 200
+   },
+   "main roads first, then oldest": {
+    "harmWithOursPercent": 89.3,
+    "townsWhereOursIsBetter": 199
+   },
+   "all-knowing": {
+    "harmWithOursPercent": 114.6,
+    "townsWhereOursIsBetter": 0
+   }
+  }
+ },
+ "flat": {
+  "note": "Roads differ much less, so the road says less",
+  "against": {
+   "largest box in the photo first": {
+    "harmWithOursPercent": 96,
+    "townsWhereOursIsBetter": 161
+   },
+   "widest hole first": {
+    "harmWithOursPercent": 98.4,
+    "townsWhereOursIsBetter": 123
+   },
+   "oldest report first": {
+    "harmWithOursPercent": 62.2,
+    "townsWhereOursIsBetter": 200
+   },
+   "most calls first": {
+    "harmWithOursPercent": 80,
+    "townsWhereOursIsBetter": 200
+   },
+   "main roads first, then oldest": {
+    "harmWithOursPercent": 82.1,
+    "townsWhereOursIsBetter": 200
+   },
+   "all-knowing": {
+    "harmWithOursPercent": 121,
+    "townsWhereOursIsBetter": 0
+   }
+  }
+ },
+ "wrong": {
+  "note": "The kind of road says nothing about traffic. Bad for our order on purpose",
+  "against": {
+   "largest box in the photo first": {
+    "harmWithOursPercent": 107.3,
+    "townsWhereOursIsBetter": 20
+   },
+   "widest hole first": {
+    "harmWithOursPercent": 110,
+    "townsWhereOursIsBetter": 10
+   },
+   "oldest report first": {
+    "harmWithOursPercent": 68,
+    "townsWhereOursIsBetter": 200
+   },
+   "most calls first": {
+    "harmWithOursPercent": 91.3,
+    "townsWhereOursIsBetter": 187
+   },
+   "main roads first, then oldest": {
+    "harmWithOursPercent": 69.5,
+    "townsWhereOursIsBetter": 200
+   },
+   "all-knowing": {
+    "harmWithOursPercent": 138.3,
+    "townsWhereOursIsBetter": 0
+   }
+  }
+ }
+}
