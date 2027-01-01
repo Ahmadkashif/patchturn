@@ -1,0 +1,10 @@
+{
+ "written": "2027-01-01T08:12",
+ "least": 0.31,
+ "false_alarms_per_100_tuning_photos": 8.8,
+ "least_simple": 0.3,
+ "pass": "4",
+ "one_photo_at_least": 0.47,
+ "two_photos_at_least": 0.31,
+ "chosen_on": "the tuning photos from Brazil and Iraq only"
+}

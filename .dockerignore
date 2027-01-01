@@ -1,0 +1,15 @@
+node_modules
+.next
+.next-e2e
+data
+.e2e-data
+backups
+test-results
+.env
+.env.*
+docs
+tests
+.dev-data
+training
+brand
+.e2e-road.mjpeg
